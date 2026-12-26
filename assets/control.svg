@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" fill="none" stroke="#d4e0ed" stroke-width="1.2"/></pattern>
+ <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V7" stroke="#bd6a2f" stroke-width="1.5"/></pattern>
+ <path id="plane" d="M18 0 4-3-6-16-10-16-6-3-14-3-17-7-20-7-18 0-20 7-17 7-14 3-6 3-10 16-6 16 4 3Z" stroke-linejoin="round" stroke-width="1.6" stroke="#fff"/>
+</defs>
+<rect width="600" height="240" fill="#edf3f8"/>
+<rect width="600" height="240" fill="url(#grid)"/>
+<g transform="translate(290 120)"><circle r="67" stroke="#b86932" fill="#f7e4cc" fill-opacity=".53" stroke-dasharray="5 5" stroke-width="1.6"/>
+<circle r="42" fill="#fbe9d4" stroke="#bd6a2f" stroke-width="2"/><circle r="42" fill="url(#hatch)"/></g>
+<path d="M36 115H214M366 115H555" stroke-width="1.6" stroke-dasharray="6 6" stroke="#889cb4"/>
+<g fill="none" stroke-width="3.4">
+ <path d="M36 88C175 88 198 30 290 30S404 88 560 88" stroke="#2159a0"/>
+ <path d="M36 134C187 134 204 202 290 202S389 134 560 134" stroke="#157d7d"/>
+ <path d="M36 157C187 157 205 219 290 219S402 157 560 157" stroke="#6889ad" stroke-width="2.5"/>
+</g>
+<g fill="#fff" stroke-width="2.6">
+ <g stroke="#2159a0"><circle cx="36" cy="88" r="5"/><circle cx="139" cy="74" r="4"/><circle cx="290" cy="30" r="4"/><circle cx="465" cy="78" r="4"/><circle cx="560" cy="88" r="5"/></g>
+ <g stroke="#157d7d"><circle cx="36" cy="134" r="5"/><circle cx="136" cy="146" r="4"/><circle cx="290" cy="202" r="4"/><circle cx="452" cy="146" r="4"/><circle cx="560" cy="134" r="5"/></g>
+ <g stroke="#6889ad"><circle cx="36" cy="157" r="5"/><circle cx="560" cy="157" r="5"/></g>
+</g>
+<use href="#plane" transform="translate(377 50) rotate(21) scale(1.35)" fill="#184d92"/>
+<use href="#plane" transform="translate(184 163) rotate(25) scale(1.2)" fill="#116f70"/>
+<use href="#plane" transform="translate(405 182) rotate(-25)" fill="#516e96"/>
+</svg>
